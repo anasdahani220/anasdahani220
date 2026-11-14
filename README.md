@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Anas Dahani 👋</h1>
+<h1 align="center">Hi, I'm Anas Dahani </h1>
 <h3 align="center">AI & Data Science Engineering Student @ EMSI Marrakech | AI Automation & Full-Stack Developer</h3>
 
 <p align="center">
@@ -8,14 +8,14 @@
 
 ---
 
-### 🧑‍💻 About Me
+###  About Me
 
-- 🎓 Engineering student in **Artificial Intelligence & Data Science** at **EMSI Marrakech** (2026 – 2028)
-- 🎓 **Bachelor's Degree (Licence) in AI & Software Engineering** – Ibn Zohr University, Ouarzazate (2026)
-- ⚙️ Building **AI automation workflows** (n8n, Make) and **LLM-powered apps**
-- 🌐 Developing **full-stack web apps** with Next.js, React and Supabase
-- 🌱 Currently learning: **Machine Learning, Data Science, RAG & AI Agents**
-- 🤝 Open to **internships, freelance projects and open source collaborations**
+-  Engineering student in **Artificial Intelligence & Data Science** at **EMSI Marrakech** (2026 – 2028)
+-  **Bachelor's Degree (Licence) in AI & Software Engineering** , Ibn Zohr University, Ouarzazate (2026)
+-  Building **AI automation workflows** (n8n, Make) and **LLM-powered apps**
+-  Developing **full-stack web apps** with Next.js, React and Supabase
+-  Currently learning: **Machine Learning, Data Science, RAG & AI Agents**
+-  Looking for a **PFA internship in AI / Data Science** , open to freelance and open source collaborations
 
 ---
 
