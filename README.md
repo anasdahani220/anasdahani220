@@ -61,6 +61,7 @@
 ---
 ### 🌍 Open Source Contributions
 
+**6 merged PRs** across 4 projects (neo.mjs, neo-agent-brain, OpenBusinessERP, Odyssey), plus test cases adopted in big-AGI (7k ⭐) — covering bug fixes, Playwright e2e tests, build optimization and MCP schemas.
 | Project | Contribution | Status |
 |---|---|---|
 | [**big-AGI**](https://github.com/enricoros/big-AGI) ⭐ 7k | Markdown code-fence parser fix + 8 test cases (TypeScript) — [PR #1282](https://github.com/enricoros/big-AGI/pull/1282) | 🧪 Test cases adopted in the shipped fix |
