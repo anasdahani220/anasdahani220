@@ -67,8 +67,8 @@
 **6 merged PRs** across 4 projects (neo.mjs, neo-agent-brain, OpenBusinessERP, Odyssey), plus test cases adopted in big-AGI (7k ⭐) — covering bug fixes, Playwright e2e tests, build optimization and MCP schemas.
 | Project | Contribution | Status |
 |---|---|---|
-| [CesiumGS/cesium](https://github.com/CesiumGS/cesium) ⭐16k | Fixed ETC2 compressed texture support never being detected (misspelled WebGL extension name) + unit test | [#14075](https://github.com/CesiumGS/cesium/pull/14075) | ✅ Merged |
-| [**big-AGI**](https://github.com/enricoros/big-AGI) ⭐ 7k | Markdown code-fence parser fix + 8 test cases (TypeScript) — [PR #1282](https://github.com/enricoros/big-AGI/pull/1282) | 🧪 Test cases adopted in the shipped fix |
+| [CesiumGS/cesium](https://github.com/CesiumGS/cesium) ⭐16k | Fixed ETC2 compressed texture support never being detected (misspelled WebGL extension name) + unit test [#14075](https://github.com/CesiumGS/cesium/pull/14075) | ✅ Merged |
+| [**big-AGI**](https://github.com/enricoros/big-AGI) ⭐ 7k | Markdown code-fence parser fix + 8 test cases (TypeScript) [PR #1282](https://github.com/enricoros/big-AGI/pull/1282) | 🧪 Test cases adopted in the shipped fix |
 | [**neo.mjs**](https://github.com/neomjs/neo) ⭐ 3.3k | Neural Link e2e fixture: actionable error when a fleet-mode Bridge refuses the test runner, unit-tested with stubs (JS/Playwright) — [PR #20386](https://github.com/neomjs/neo/pull/20386) | ✅ Merged |
 | [neo.mjs](https://github.com/neomjs/neo) ⭐ 3.3k | Calendar timezone fix: week-view drops landed one day late at UTC+12+ (e.g. Auckland); timezone-parameterized Playwright e2e test with red-first proof (JS/Playwright) — [PR #20843](https://github.com/neomjs/neo/pull/20843) | ✅ Merged |
 | [**neo.mjs**](https://github.com/neomjs/neo) ⭐ 3.3k | Dist builds copy only the 6 Font Awesome files the runtime loads instead of 5,839 (~84 MB saved), shared copy list + CSS `url(...)` guard spec — [PR #20738](https://github.com/neomjs/neo/pull/20738) | ✅ Merged |
