@@ -64,7 +64,6 @@
 ---
 ### 🌍 Open Source Contributions
 
-**6 merged PRs** across 4 projects (neo.mjs, neo-agent-brain, OpenBusinessERP, Odyssey), plus test cases adopted in big-AGI (7k ⭐) — covering bug fixes, Playwright e2e tests, build optimization and MCP schemas.
 | Project | Contribution | Status |
 |---|---|---|
 | [CesiumGS/cesium](https://github.com/CesiumGS/cesium) ⭐16k | Fixed ETC2 compressed texture support never being detected (misspelled WebGL extension name) + unit test [#14075](https://github.com/CesiumGS/cesium/pull/14075) | ✅ Merged |
