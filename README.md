@@ -66,6 +66,7 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| [**Glances**](https://github.com/nicolargo/glances) ⭐ 34k | ARM GPU temperature on Raspberry Pi: fall back to the SoC thermal zone when the GPU has no hwmon sensor, + 4 tests on a fake sysfs (Python/pytest) — [PR #3866](https://github.com/nicolargo/glances/pull/3866) | ✅ Merged |
 | [CesiumGS/cesium](https://github.com/CesiumGS/cesium) ⭐16k | Fixed ETC2 compressed texture support never being detected (misspelled WebGL extension name) + unit test [#14075](https://github.com/CesiumGS/cesium/pull/14075) | ✅ Merged |
 | [**big-AGI**](https://github.com/enricoros/big-AGI) ⭐ 7k | Markdown code-fence parser fix + 8 test cases (TypeScript) [PR #1282](https://github.com/enricoros/big-AGI/pull/1282) | 🧪 Test cases adopted in the shipped fix |
 | [**neo.mjs**](https://github.com/neomjs/neo) ⭐ 3.3k | Neural Link e2e fixture: actionable error when a fleet-mode Bridge refuses the test runner, unit-tested with stubs (JS/Playwright) — [PR #20386](https://github.com/neomjs/neo/pull/20386) | ✅ Merged |
