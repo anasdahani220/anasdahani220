@@ -66,6 +66,7 @@
 
 | Project | Contribution | Status |
 |---|---|---|
+| [**Ionic Framework**](https://github.com/ionic-team/ionic-framework) ⭐ 52k | Accessibility: expose `ion-popover` as a dialog to screen readers (`role="dialog"` + `aria-modal` on the shadow content, inheriting `aria-label`/`role` like `ion-modal`) + spec tests, keyboard-checked in nested popovers and `ion-select` (TS/Stencil) — [PR #31824](https://github.com/ionic-team/ionic-framework/pull/31824) | ✅ Merged |
 | [**Glances**](https://github.com/nicolargo/glances) ⭐ 34k | ARM GPU temperature on Raspberry Pi: fall back to the SoC thermal zone when the GPU has no hwmon sensor, + 4 tests on a fake sysfs (Python/pytest) — [PR #3866](https://github.com/nicolargo/glances/pull/3866) | ✅ Merged |
 | [CesiumGS/cesium](https://github.com/CesiumGS/cesium) ⭐16k | Fixed ETC2 compressed texture support never being detected (misspelled WebGL extension name) + unit test [#14075](https://github.com/CesiumGS/cesium/pull/14075) | ✅ Merged |
 | [**big-AGI**](https://github.com/enricoros/big-AGI) ⭐ 7k | Markdown code-fence parser fix + 8 test cases (TypeScript) [PR #1282](https://github.com/enricoros/big-AGI/pull/1282) | 🧪 Test cases adopted in the shipped fix |
