@@ -19,7 +19,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -52,7 +52,7 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -62,7 +62,7 @@
 | [**notes-app-nextjs**](https://github.com/anasdahani220/notes-app-nextjs) | Full-stack notes app | Next.js, TypeScript |
 
 ---
-### 🌍 Open Source Contributions
+### Open Source Contributions
 
 | Project | Contribution | Status |
 |---|---|---|
