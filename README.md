@@ -79,4 +79,4 @@
 
 
 
-<p align="center"><i>"Building intelligent systems that create real value." 🚀</i></p>
+<p align="center"><i>"Building intelligent systems that create real value." </i></p>
